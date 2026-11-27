@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECOX Engineering — Clean &amp; Sustainable Energy Infrastructure</title>
+  <meta name="description" content="ECOX Engineering delivers utility-scale solar and wind energy systems, grid infrastructure, and sustainable structural engineering built with geometric precision.">
+  <link rel="icon" type="image/svg+xml" href="./assets/ecox-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Architectural Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="ECOX Engineering Home">
+        <img class="brand-logo" src="./assets/ecox-logo-light.svg" alt="ECOX Engineering Logo" width="150" height="30">
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#lifecycle">Approach</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#portfolio">Showcase</a>
+        <a href="#identity">Identity</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="#contact">Start a Brief</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#lifecycle">Engineering Approach</a>
+      <a href="#capabilities">Core Capabilities</a>
+      <a href="#portfolio">Project Showcase</a>
+      <a href="#identity">Brand &amp; Voice</a>
+      <a href="#contact">Start a Project Brief</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: Navy Blueprint Stage -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Clean &amp; Sustainable Energy</span>
+          <h1>Engineering systems <span class="accent">built to endure.</span></h1>
+          <p>
+            ECOX designs and delivers utility-scale renewable power, resilient grid corridors, and
+            sustainable structural infrastructure—combining geometric precision with clean-energy innovation.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#capabilities">Explore Capabilities</a>
+            <a class="btn btn-outline-light" href="#portfolio">Inspect Showcase</a>
+          </div>
+
+          <div class="hero-switcher">
+            <span class="switcher-label">Select Engineering Focus</span>
+            <div class="switcher-tabs" role="group" aria-label="Hero engineering discipline selector">
+              <button class="switcher-btn is-active" type="button" data-mode="solar">Solar &amp; Grid</button>
+              <button class="switcher-btn" type="button" data-mode="wind">Wind Corridors</button>
+              <button class="switcher-btn" type="button" data-mode="civic">Sustainable Facilities</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <span class="blueprint-corner tl"></span>
+            <span class="blueprint-corner tr"></span>
+            <span class="blueprint-corner bl"></span>
+            <span class="blueprint-corner br"></span>
+            <img id="hero-img" src="./assets/solar-array.jpg" alt="Utility-scale solar photovoltaic array aligned toward warm morning sunlight">
+            <div class="hero-frame-overlay"></div>
+            <div class="hero-telemetry">
+              <div class="telemetry-item">
+                <span>Discipline</span>
+                <strong id="tel-discipline">Solar &amp; Utility Grid</strong>
+              </div>
+              <div class="telemetry-item">
+                <span>Core Focus</span>
+                <strong id="tel-focus">Photovoltaic Arrays &amp; HV Substations</strong>
+              </div>
+              <div class="telemetry-item">
+                <span>Environment</span>
+                <strong id="tel-env">Arid &amp; High-Irradiance Corridors</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Pillars Strip -->
+    <section class="blueprint-strip" aria-label="ECOX Engineering Principles">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <span class="strip-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Clean &amp; Sustainable Energy</strong>
+            <span>Solar, wind &amp; resilient grids</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <span class="strip-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Technology &amp; Efficiency</strong>
+            <span>BIM spatial accuracy &amp; SCADA</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <span class="strip-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Nature &amp; Innovation</strong>
+            <span>Low-impact civil integration</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <span class="strip-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Defect-Free Dimensions</strong>
+            <span>Clear tolerances from concept to handover</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Engineering Lifecycle -->
+    <section class="section section-ice" id="lifecycle">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div>
+            <span class="eyebrow">Engineering Approach</span>
+            <h2 class="section-title">From concept to commissioned asset.</h2>
+          </div>
+          <p class="section-lead">
+            Every project follows a disciplined four-stage engineering sequence—moving from site feasibility
+            and exact spatial dimensions to field commissioning without guesswork.
+          </p>
+        </div>
+
+        <div class="lifecycle-grid" data-reveal>
+          <div class="stage-list" role="tablist" aria-label="Engineering Lifecycle Stages">
+            <button class="stage-btn is-active" type="button" role="tab" aria-selected="true" data-stage="concept">
+              <span class="stage-num tabular">01</span>
+              <div>
+                <h3>Concept &amp; Site Feasibility</h3>
+                <p>Terrain evaluation, resource yield modeling, and grid interconnection baselines.</p>
+              </div>
+            </button>
+            <button class="stage-btn" type="button" role="tab" aria-selected="false" data-stage="dimensions">
+              <span class="stage-num tabular">02</span>
+              <div>
+                <h3>Precision Dimensions &amp; Tolerances</h3>
+                <p>Geometrically coordinated clearances, structural loads, and thermal derating.</p>
+              </div>
+            </button>
+            <button class="stage-btn" type="button" role="tab" aria-selected="false" data-stage="design">
+              <span class="stage-num tabular">03</span>
+              <div>
+                <h3>Structural, Electrical &amp; Civil Design</h3>
+                <p>Complete Issued-for-Construction packages uniting civil, steel, and HV power.</p>
+              </div>
+            </button>
+            <button class="stage-btn" type="button" role="tab" aria-selected="false" data-stage="commissioning">
+              <span class="stage-num tabular">04</span>
+              <div>
+                <h3>Field Execution &amp; Commissioning</h3>
+                <p>On-site QA/QC verification, protection testing, and verified grid synchronization.</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="stage-board" aria-live="polite">
+            <div class="stage-schematic" id="stage-schematic">
+              <svg viewBox="0 0 420 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="20" y="20" width="380" height="140" rx="8" stroke="rgba(238,243,250,0.22)" stroke-dasharray="4 4"/>
+                <path d="M40 130 Q120 70 200 105 T370 65" stroke="#00B86B" stroke-width="2.5"/>
+                <circle cx="120" cy="88" r="6" fill="#00B86B"/>
+                <circle cx="200" cy="105" r="6" fill="#FFFFFF"/>
+                <circle cx="310" cy="82" r="6" fill="#00B86B"/>
+                <line x1="120" y1="32" x2="120" y2="148" stroke="rgba(238,243,250,0.2)"/>
+                <line x1="310" y1="32" x2="310" y2="148" stroke="rgba(238,243,250,0.2)"/>
+                <text x="36" y="42" fill="#EEF3FA" font-size="11" font-family="Space Grotesk, sans-serif">SITE ENVELOPE &amp; CORRIDOR AXIS</text>
+              </svg>
+            </div>
+            <div class="stage-details">
+              <h3 id="stage-title">01 · Concept &amp; Site Feasibility</h3>
+              <p id="stage-desc">
+                Before drawing a single beam or feeder line, we evaluate terrain, solar/wind resource profiles,
+                geotechnical conditions, and grid interconnection capacity.
+              </p>
+              <ul class="deliverables-list" id="stage-deliverables">
+                <li>Geotechnical &amp; Topographic Survey</li>
+                <li>Grid Interconnection Modeling</li>
+                <li>Resource Yield &amp; Load Forecasting</li>
+                <li>Environmental &amp; Permitting Baseline</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Core Engineering Capabilities -->
+    <section class="section section-white" id="capabilities">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div>
+            <span class="eyebrow">Core Capabilities</span>
+            <h2 class="section-title">Multidisciplinary engineering under one roof.</h2>
+          </div>
+          <p class="section-lead">
+            Explore our four primary practice areas. Select any discipline to inspect its technical deliverables and engineering standards.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="cap-card cap-card--wide" data-reveal>
+            <div class="cap-media">
+              <span class="cap-tag">Power &amp; Storage</span>
+              <img src="./assets/solar-array.jpg" alt="Repeating rows of utility-scale solar panels catching sunrise">
+            </div>
+            <div class="cap-body">
+              <div>
+                <h3>Utility Solar &amp; Grid Infrastructure</h3>
+                <p>
+                  High-yield photovoltaic plants, battery energy storage pads, medium-voltage collector networks,
+                  and step-up utility substations engineered for harsh climates.
+                </p>
+              </div>
+              <div class="cap-footer">
+                <span class="cap-meta">PV Layouts · BESS · Substations</span>
+                <button class="cap-inspect" type="button" data-cap="solar">Inspect Scope <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cap-card cap-card--narrow" data-reveal>
+            <div class="cap-media">
+              <span class="cap-tag">Wind &amp; HV Lines</span>
+              <img src="./assets/wind-grid.jpg" alt="Wind turbine array and overhead transmission corridor">
+            </div>
+            <div class="cap-body">
+              <div>
+                <h3>Wind Corridors &amp; Transmission</h3>
+                <p>
+                  Turbine foundation engineering, crane pads, heavy-haul access roads, and high-voltage transmission corridors.
+                </p>
+              </div>
+              <div class="cap-footer">
+                <span class="cap-meta">Foundations · HV Routing</span>
+                <button class="cap-inspect" type="button" data-cap="wind">Inspect Scope <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cap-card cap-card--narrow" data-reveal>
+            <div class="cap-media">
+              <span class="cap-tag">Net-Zero Architecture</span>
+              <img src="./assets/sustainable-hub.jpg" alt="Modern steel-and-glass sustainable engineering headquarters with solar louvers">
+            </div>
+            <div class="cap-body">
+              <div>
+                <h3>Sustainable Civic &amp; Industrial Facilities</h3>
+                <p>
+                  Operations centers and industrial campuses pairing efficient MEP systems with solar louver canopies and living facades.
+                </p>
+              </div>
+              <div class="cap-footer">
+                <span class="cap-meta">Structural Steel · MEP · Microgrids</span>
+                <button class="cap-inspect" type="button" data-cap="hub">Inspect Scope <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cap-card cap-card--wide" data-reveal>
+            <div class="cap-media">
+              <span class="cap-tag">Envelopes &amp; Systems</span>
+              <img src="./assets/green-facade.jpg" alt="Contemporary glass-and-greenery sustainable engineering complex">
+            </div>
+            <div class="cap-body">
+              <div>
+                <h3>Civil Structures &amp; Green Envelopes</h3>
+                <p>
+                  Structural engineering, deep foundations, and daylight-optimized building envelopes designed for long-term resilience and low operational energy.
+                </p>
+              </div>
+              <div class="cap-footer">
+                <span class="cap-meta">Structural Analysis · Envelope QA</span>
+                <button class="cap-inspect" type="button" data-cap="civil">Inspect Scope <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Signature Showcase + Blueprint Layer Inspector -->
+    <section class="section section-navy" id="portfolio">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div>
+            <span class="eyebrow">Infrastructure Showcase</span>
+            <h2 class="section-title">Leading lines &amp; engineered precision.</h2>
+          </div>
+          <p class="section-lead">
+            Filter by sector or activate the live Blueprint Overlay to inspect structural axes, solar azimuth lines, and grid vectors across each scene.
+          </p>
+        </div>
+
+        <div class="inspector-bar" data-reveal>
+          <div class="filter-pills" role="group" aria-label="Filter showcase by sector">
+            <button class="filter-pill is-active" type="button" data-filter="all">All Sectors</button>
+            <button class="filter-pill" type="button" data-filter="energy">Clean Energy</button>
+            <button class="filter-pill" type="button" data-filter="grid">Grid &amp; Technology</button>
+            <button class="filter-pill" type="button" data-filter="architecture">Sustainable Facilities</button>
+          </div>
+
+          <button class="layer-toggle" id="layer-toggle" type="button" aria-pressed="false">
+            Blueprint Overlay: Off
+          </button>
+        </div>
+
+        <div class="portfolio-grid" data-reveal>
+          <article class="project-tile" data-category="energy">
+            <img src="./assets/solar-array.jpg" alt="Utility solar tracker rows leading toward horizon">
+            <svg class="blueprint-svg-layer" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="0" y1="360" x2="800" y2="360" stroke="#00B86B" stroke-width="1.5" stroke-dasharray="6 6"/>
+              <line x1="400" y1="130" x2="90" y2="500" stroke="#00B86B" stroke-width="1.5"/>
+              <line x1="400" y1="130" x2="710" y2="500" stroke="#00B86B" stroke-width="1.5"/>
+              <circle cx="400" cy="130" r="18" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+              <text x="24" y="38" fill="#00B86B" font-size="14" font-family="Space Grotesk, sans-serif">AXIS 01 · SOLAR TRACKER AZIMUTH &amp; ROW PITCH</text>
+            </svg>
+            <div class="project-caption">
+              <span>Clean Energy</span>
+              <h3>High-Irradiance Solar Corridor</h3>
+              <p>Single-axis array alignment with central collector trenching.</p>
+            </div>
+          </article>
+
+          <article class="project-tile" data-category="energy">
+            <img src="./assets/wind-grid.jpg" alt="Coastal wind turbine rows and transmission towers">
+            <svg class="blueprint-svg-layer" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true">
+              <polyline points="80,420 260,290 460,290 720,160" stroke="#00B86B" stroke-width="2" fill="none"/>
+              <circle cx="260" cy="290" r="8" fill="#00B86B"/>
+              <circle cx="460" cy="290" r="8" fill="#FFFFFF"/>
+              <line x1="40" y1="290" x2="760" y2="290" stroke="rgba(255,255,255,0.4)" stroke-dasharray="4 4"/>
+              <text x="24" y="38" fill="#00B86B" font-size="14" font-family="Space Grotesk, sans-serif">AXIS 02 · WAKE CLEARANCE &amp; HV CORRIDOR</text>
+            </svg>
+            <div class="project-caption">
+              <span>Clean Energy</span>
+              <h3>Coastal Wind &amp; HV Transmission</h3>
+              <p>Optimized wake spacing integrated with dual-circuit transmission towers.</p>
+            </div>
+          </article>
+
+          <article class="project-tile" data-category="grid">
+            <img src="./assets/grid-modules.jpg" alt="High-efficiency blue crystalline solar modules against bright sky">
+            <svg class="blueprint-svg-layer" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true">
+              <rect x="60" y="70" width="680" height="340" stroke="rgba(255,255,255,0.45)" stroke-width="1.2" fill="none"/>
+              <line x1="60" y1="240" x2="740" y2="240" stroke="#00B86B" stroke-width="1.5"/>
+              <line x1="400" y1="70" x2="400" y2="410" stroke="#00B86B" stroke-width="1.5"/>
+              <text x="24" y="38" fill="#00B86B" font-size="14" font-family="Space Grotesk, sans-serif">AXIS 03 · MODULE TILT &amp; STRING TELEMETRY</text>
+            </svg>
+            <div class="project-caption">
+              <span>Grid &amp; Technology</span>
+              <h3>Modular Collector Field</h3>
+              <p>High-density photovoltaic racking engineered for low thermal loss.</p>
+            </div>
+          </article>
+
+          <article class="project-tile" data-category="architecture">
+            <img src="./assets/sustainable-hub.jpg" alt="Modern steel-and-glass sustainable engineering headquarters">
+            <svg class="blueprint-svg-layer" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="120" y1="60" x2="120" y2="440" stroke="#00B86B" stroke-width="1.5"/>
+              <line x1="340" y1="60" x2="340" y2="440" stroke="rgba(255,255,255,0.45)" stroke-dasharray="5 5"/>
+              <line x1="560" y1="60" x2="560" y2="440" stroke="#00B86B" stroke-width="1.5"/>
+              <path d="M90 120 H710" stroke="#FFFFFF" stroke-width="1.2"/>
+              <text x="24" y="38" fill="#00B86B" font-size="14" font-family="Space Grotesk, sans-serif">AXIS 04 · STRUCTURAL RIBS &amp; SOLAR LOUVERS</text>
+            </svg>
+            <div class="project-caption">
+              <span>Sustainable Facilities</span>
+              <h3>Net-Zero Engineering Hub</h3>
+              <p>Daylight-calibrated structural glazing with integrated solar canopies.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Look, Voice & Brand Geometry -->
+    <section class="section section-ice" id="identity">
+      <div class="container identity-grid">
+        <div data-reveal>
+          <span class="eyebrow">Look &amp; Voice</span>
+          <h2 class="section-title">How ECOX works and communicates.</h2>
+          <p class="section-lead">
+            Engineering partners deserve clear answers, accurate numbers, and dependable delivery. Our communication standard reflects how we build.
+          </p>
+
+          <div class="voice-list">
+            <div class="voice-item">
+              <h3>Informative</h3>
+              <p>Clear facts, plain language, and transparent technical documentation—no jargon for its own sake.</p>
+            </div>
+            <div class="voice-item">
+              <h3>Aspirational</h3>
+              <p>We look forward, showing what resilient clean-energy infrastructure makes possible for communities and industry.</p>
+            </div>
+            <div class="voice-item">
+              <h3>Businesslike</h3>
+              <p>Professional, direct, and respectful of project schedules, budgets, and engineering teams.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="identity-panel" data-reveal aria-label="ECOX Brand Architecture">
+          <div class="identity-panel-top">
+            <img src="./assets/ecox-logo-light.svg" alt="ECOX Brand Mark" width="136" height="28">
+            <span class="identity-badge">Brand System · Option 03</span>
+          </div>
+
+          <div class="concept-steps">
+            <div class="concept-box">
+              <div class="concept-letter">E</div>
+              <span>Energy Flow</span>
+            </div>
+            <div class="concept-box">
+              <div class="concept-letter">C+O</div>
+              <span>Core Precision</span>
+            </div>
+            <div class="concept-box">
+              <div class="concept-letter">X</div>
+              <span>Grid Intersect</span>
+            </div>
+          </div>
+
+          <div class="palette-row">
+            <div class="swatch">
+              <div class="swatch-chip" style="background:#002D74;"></div>
+              <div class="swatch-meta">
+                <strong>Navy</strong>
+                <span class="tabular">#002D74</span>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch-chip" style="background:#00AD7C;"></div>
+              <div class="swatch-meta">
+                <strong>Green</strong>
+                <span class="tabular">#00AD7C</span>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch-chip" style="background:#EEF3FA;"></div>
+              <div class="swatch-meta">
+                <strong>Ice White</strong>
+                <span class="tabular">#EEF3FA</span>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch-chip" style="background:#788397;"></div>
+              <div class="swatch-meta">
+                <strong>Slate Gray</strong>
+                <span class="tabular">#788397</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 6: Interactive Engineering Brief Builder -->
+    <section class="section section-white" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-sidebar" data-reveal>
+          <div>
+            <span class="eyebrow">Project Inquiries</span>
+            <h2 class="section-title" style="color: var(--navy);">Start an engineering brief.</h2>
+            <p class="section-lead" style="color: var(--slate-dark);">
+              Select your target disciplines and project phase to generate a structured technical brief ready for our engineering team.
+            </p>
+          </div>
+
+          <div class="info-tile">
+            <h3>ECOX Engineering Desk</h3>
+            <p>
+              Direct engineering advisory for utility-scale solar, wind corridors, structural works, and sustainable facilities.
+            </p>
+            <ul class="info-list">
+              <li><span>Primary Focus</span><strong>Clean Energy &amp; Infrastructure</strong></li>
+              <li><span>Design Standard</span><strong>BIM · IEC / IEEE · Eurocode</strong></li>
+              <li><span>Typography</span><strong>Space Grotesk</strong></li>
+              <li><span>Palette</span><strong>Navy &amp; Clean Energy Green</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="contact-card" data-reveal>
+          <form id="brief-form">
+            <div>
+              <span class="eyebrow">1 · Select Disciplines</span>
+              <div class="chip-group" role="group" aria-label="Select engineering disciplines">
+                <button class="scope-chip is-selected" type="button" aria-pressed="true" data-scope="Solar & Grid">Solar &amp; Grid</button>
+                <button class="scope-chip" type="button" aria-pressed="false" data-scope="Wind Energy">Wind Energy</button>
+                <button class="scope-chip" type="button" aria-pressed="false" data-scope="Sustainable Facilities">Sustainable Facilities</button>
+                <button class="scope-chip" type="button" aria-pressed="false" data-scope="Civil & Structural">Civil &amp; Structural</button>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Your Name</label>
+                <input id="f-name" type="text" placeholder="e.g. Tariq Al-Mansoor" required>
+              </div>
+              <div class="field">
+                <label for="f-org">Organization</label>
+                <input id="f-org" type="text" placeholder="Company or Authority">
+              </div>
+              <div class="field">
+                <label for="f-stage">Project Phase</label>
+                <select id="f-stage">
+                  <option value="Concept & Feasibility">01 · Concept &amp; Feasibility</option>
+                  <option value="Precision Dimensions & BIM">02 · Precision Dimensions &amp; BIM</option>
+                  <option value="Detailed IFC Design">03 · Detailed IFC Design</option>
+                  <option value="Commissioning & QA/QC">04 · Commissioning &amp; QA/QC</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-location">Project Region / Site</label>
+                <input id="f-location" type="text" placeholder="City, Region, or Corridor">
+              </div>
+              <div class="field field--full">
+                <label for="f-notes">Technical Requirements</label>
+                <textarea id="f-notes" rows="3" placeholder="Share capacity targets, site constraints, or timeline milestones..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Generate Project Brief</button>
+              <button class="btn btn-outline-navy" id="copy-brief" type="button">Copy Brief</button>
+            </div>
+          </form>
+
+          <div class="brief-output" id="brief-output" aria-live="polite">
+            <h4>Brief Ready</h4>
+            <pre id="brief-text"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Capability Scope Modal -->
+  <div class="modal-backdrop" id="cap-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="modal-title">Engineering Discipline</h3>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary"></p>
+        <ul id="modal-list"></ul>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-primary" id="modal-apply" type="button">Add Discipline to Brief</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="./assets/ecox-logo-dark.svg" alt="ECOX Engineering Logo" width="144" height="29">
+          <p>
+            Clean energy, grid infrastructure, and sustainable structural engineering built with geometric precision.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#lifecycle">Approach</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#portfolio">Showcase</a></li>
+            <li><a href="#identity">Identity</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Disciplines</h4>
+          <ul>
+            <li><a href="#capabilities">Solar &amp; Utility Grids</a></li>
+            <li><a href="#capabilities">Wind Corridors</a></li>
+            <li><a href="#capabilities">Sustainable Facilities</a></li>
+            <li><a href="#capabilities">Civil &amp; Structural</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#contact">Start a Project Brief</a></li>
+            <li><a href="#identity">Brand &amp; Voice</a></li>
+            <li><a href="#top">Back to Top</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ECOX Engineering. Clean &amp; Sustainable Energy Infrastructure.</span>
+        <span>Built with Space Grotesk · Option 3 Navy &amp; Green System</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
