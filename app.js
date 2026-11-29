@@ -5,7 +5,10 @@
 (() => {
   'use strict';
 
-  const HERO_MODES = {
+  // Language: index.html is English, index2.html is Arabic (<html lang="ar">)
+  const IS_AR = (document.documentElement.lang || '').toLowerCase().startsWith('ar');
+
+  const HERO_MODES_EN = {
     solar: {
       img: './solar-array.jpg',
       alt: 'Utility-scale solar photovoltaic array aligned toward warm morning sunlight',
@@ -29,7 +32,7 @@
     }
   };
 
-  const LIFECYCLE_STAGES = {
+  const LIFECYCLE_STAGES_EN = {
     concept: {
       title: '01 · Concept & Site Feasibility',
       desc: 'Before drawing a single beam or feeder line, we evaluate terrain, solar/wind resource profiles, geotechnical conditions, and grid interconnection capacity.',
@@ -109,7 +112,7 @@
     }
   };
 
-  const CAPABILITY_DETAILS = {
+  const CAPABILITY_DETAILS_EN = {
     solar: {
       title: 'Utility Solar & Grid Infrastructure',
       summary: 'End-to-end civil, structural, and high-voltage electrical engineering for solar parks, battery energy storage systems (BESS), and utility substations.',
@@ -155,6 +158,153 @@
       scopeValue: 'Civil & Structural'
     }
   };
+
+  // ---- Arabic content (used when the page is index2.html) ----
+  const HERO_MODES_AR = {
+    solar: {
+      img: './solar-array.jpg',
+      alt: 'محطة ألواح شمسية على نطاق المرافق تتجه نحو شمس الصباح',
+      discipline: 'الطاقة الشمسية وشبكات المرافق',
+      focus: 'المصفوفات الكهروضوئية ومحطات الجهد العالي',
+      environment: 'الممرات الجافة عالية الإشعاع الشمسي'
+    },
+    wind: {
+      img: './wind-grid.jpg',
+      alt: 'توربينات رياح ساحلية وممر نقل كهرباء بالجهد العالي تحت ضوء ذهبي',
+      discipline: 'الرياح ونقل الطاقة',
+      focus: 'أساسات التوربينات وموازنة الشبكة',
+      environment: 'المرتفعات الساحلية والأراضي المفتوحة'
+    },
+    civic: {
+      img: './sustainable-hub.jpg',
+      alt: 'مجمّع هندسي مستدام من الفولاذ والزجاج مع مظلات شمسية ومساحات خضراء',
+      discipline: 'المنشآت المستدامة',
+      focus: 'أنظمة إنشائية وكهروميكانيكية صفرية الانبعاثات',
+      environment: 'مناطق الابتكار الحضرية'
+    }
+  };
+
+  const svgFrom = (stages, key, label) => stages[key].svg.replace(/<text[\s\S]*?<\/text>/, label);
+
+  const LIFECYCLE_STAGES_AR = {
+    concept: {
+      title: '01 · الفكرة ودراسة جدوى الموقع',
+      desc: 'قبل رسم أي عارضة أو خط تغذية، نقيّم التضاريس، وموارد الشمس والرياح، والظروف الجيوتقنية، وسعة الربط بالشبكة.',
+      deliverables: [
+        'المسح الجيوتقني والطبوغرافي',
+        'نمذجة الربط بالشبكة',
+        'توقّع إنتاجية الموارد والأحمال',
+        'خط الأساس البيئي ومتطلبات التصاريح'
+      ],
+      svg: svgFrom(LIFECYCLE_STAGES_EN, 'concept', '<text x="384" y="42" text-anchor="start" fill="#EEF3FA" font-size="12" font-family="IBM Plex Sans Arabic, sans-serif">نطاق الموقع ومحور الممر</text>')
+    },
+    dimensions: {
+      title: '02 · الأبعاد الدقيقة والتفاوتات',
+      desc: 'كل بحر إنشائي وخلوص أساسات وتباعد مجارٍ كهربائية يُصمَّم بدقة هندسية صارمة، فتُزال التعارضات قبل التصنيع.',
+      deliverables: [
+        'تنسيق مكاني بنمذجة BIM بمستوى LOD 400',
+        'مصفوفات الخلوصات والارتدادات',
+        'تحليل الأحمال الإنشائية واختبارات نفق الرياح',
+        'حسابات الأحمال الحرارية وتخفيض قدرة الكابلات'
+      ],
+      svg: svgFrom(LIFECYCLE_STAGES_EN, 'dimensions', '<text x="210" y="20" text-anchor="middle" fill="#00B86B" font-size="11" font-family="IBM Plex Sans Arabic, sans-serif">مسافة الخلوص · العرض / التباعد</text>')
+    },
+    design: {
+      title: '03 · التصميم الإنشائي والكهربائي والمدني',
+      desc: 'حزم هندسية متعددة التخصصات توحّد أعمال الحفر المدنية، والهياكل الفولاذية، وتوزيع الطاقة بالجهد المتوسط والعالي، وأنظمة التحكم والقياس.',
+      deliverables: [
+        'مخططات معتمدة للتنفيذ (IFC)',
+        'مخططات محطات التحويل ومرحلات الحماية',
+        'تفاصيل الخرسانة المسلحة والفولاذ',
+        'مواصفات أنظمة SCADA والقياس الآلي'
+      ],
+      svg: svgFrom(LIFECYCLE_STAGES_EN, 'design', '<text x="378" y="34" text-anchor="start" fill="#EEF3FA" font-size="12" font-family="IBM Plex Sans Arabic, sans-serif">الجملون والربط بالشبكة</text>')
+    },
+    commissioning: {
+      title: '04 · التنفيذ الميداني والتشغيل',
+      desc: 'يشرف مهندسونا على التركيب الميداني، وفحوص ضبط الجودة وتأكيدها، واختبارات الحماية، والتحقق من الأداء حتى التسليم التجاري الآمن.',
+      deliverables: [
+        'ضبط الجودة في الموقع والاختبارات غير الإتلافية',
+        'اختبار حقن المرحلات والتزامن مع الشبكة',
+        'توثيق التوأم الرقمي حسب التنفيذ الفعلي',
+        'تسليم التشغيل والصيانة'
+      ],
+      svg: svgFrom(LIFECYCLE_STAGES_EN, 'commissioning', '<text x="384" y="38" text-anchor="start" fill="#EEF3FA" font-size="12" font-family="IBM Plex Sans Arabic, sans-serif">قياس مباشر وتسليم موثّق</text>')
+    }
+  };
+
+  const CAPABILITY_DETAILS_AR = {
+    solar: {
+      title: 'الطاقة الشمسية وبنية الشبكات',
+      summary: 'هندسة مدنية وإنشائية وكهربائية متكاملة بالجهد العالي لمحطات الطاقة الشمسية، وأنظمة تخزين الطاقة بالبطاريات (BESS)، ومحطات التحويل.',
+      bullets: [
+        'تحسين تخطيط الهياكل الثابتة والمتتبعات أحادية المحور مع تسوية التضاريس',
+        'شبكات تجميع الجهد المتوسط، ومحطات رفع الجهد، ودراسات الامتثال لكود الشبكة',
+        'قواعد أنظمة BESS، والخلوصات الحرارية، وتكامل أنظمة الحماية من الحريق',
+        'بنية مراقبة SCADA وإجراءات اختبارات التشغيل'
+      ],
+      scopeValue: 'الطاقة الشمسية والشبكات'
+    },
+    wind: {
+      title: 'ممرات الرياح ونقل الطاقة بالجهد العالي',
+      summary: 'أساسات إنشائية، وممرات وصول، ومحطات تجميع مصمّمة للمرتفعات الساحلية شديدة الرياح والسهول الصحراوية المفتوحة.',
+      bullets: [
+        'هندسة أساسات التوربينات الثقالية والمثبّتة في الصخر',
+        'منصات الرافعات الثقيلة، والطرق الداخلية، وعبّارات التصريف',
+        'تخطيط مسارات النقل الهوائية وتصميم خنادق كابلات الجهد العالي الأرضية',
+        'معالجة التوافقيات، وتعويض القدرة غير الفعّالة، وتنسيق الحماية'
+      ],
+      scopeValue: 'طاقة الرياح'
+    },
+    hub: {
+      title: 'المنشآت المدنية والصناعية المستدامة',
+      summary: 'مجمّعات هندسية ومراكز تشغيل ومنشآت صناعية عالية الكفاءة تجمع عمارة الفولاذ والزجاج مع توليد طاقة نظيفة في الموقع.',
+      bullets: [
+        'هياكل فولاذية طويلة البحور ومظلات كاسرات شمسية مدمجة',
+        'أنظمة تكييف عالية الكفاءة، ومحطات مياه مبرّدة، وأنظمة كهروميكانيكية لاستعادة الحرارة',
+        'نمذجة الإضاءة الطبيعية، وتحسين الأداء الحراري لغلاف المبنى، وإعادة استخدام المياه',
+        'أتمتة المباني الذكية وأنظمة احتياطية مرنة بالشبكات المصغّرة'
+      ],
+      scopeValue: 'المنشآت المستدامة'
+    },
+    civil: {
+      title: 'البنية التحتية المدنية والإنشائية',
+      summary: 'جسور دقيقة، وجسور علوية للنقل، وأعمال أساسات عميقة مصمّمة للبيئات الصعبة ولعمر خدمة يمتد لعقود.',
+      bullets: [
+        'هندسة الجسور المعلّقة بالكابلات والصندوقية والمركّبة من الفولاذ والخرسانة',
+        'التحقق من الأحمال الزلزالية واهتزازات الرياح وعمر الكلال',
+        'أساسات الخوازيق العميقة، والجدران الاستنادية، والحماية البحرية الساحلية',
+        'مراجعة تصميم مستقلة، ومراحل قابلية التنفيذ، وخطط الفحص'
+      ],
+      scopeValue: 'الأعمال المدنية والإنشائية'
+    }
+  };
+
+  const UI = IS_AR ? {
+    overlayOn: 'طبقة المخطط: مُفعّلة',
+    overlayOff: 'طبقة المخطط: مُطفأة',
+    copied: 'تم النسخ',
+    copyFail: 'حدّد النص أعلاه لنسخه',
+    briefTitle: 'ملخص مشروع إكو إكس للهندسة',
+    contact: 'جهة التواصل', notSpecified: 'غير محدد',
+    disciplines: 'التخصصات', general: 'استشارة هندسية عامة', listSep: '، ',
+    stage: 'مرحلة التنفيذ', site: 'الموقع / المنطقة', tbc: 'يُحدَّد لاحقاً',
+    notes: 'ملاحظات النطاق', notesDefault: 'مطلوب استشارة فنية أولية.'
+  } : {
+    overlayOn: 'Blueprint Overlay: On',
+    overlayOff: 'Blueprint Overlay: Off',
+    copied: 'Copied to Clipboard',
+    copyFail: 'Select text above to copy',
+    briefTitle: 'ECOX ENGINEERING BRIEF',
+    contact: 'Contact', notSpecified: 'Not specified',
+    disciplines: 'Disciplines', general: 'General Engineering Advisory', listSep: ', ',
+    stage: 'Delivery Stage', site: 'Site / Region', tbc: 'To be confirmed',
+    notes: 'Scope Notes', notesDefault: 'Initial technical consultation requested.'
+  };
+
+  const HERO_MODES = IS_AR ? HERO_MODES_AR : HERO_MODES_EN;
+  const LIFECYCLE_STAGES = IS_AR ? LIFECYCLE_STAGES_AR : LIFECYCLE_STAGES_EN;
+  const CAPABILITY_DETAILS = IS_AR ? CAPABILITY_DETAILS_AR : CAPABILITY_DETAILS_EN;
 
   // Sticky header elevation
   const header = document.getElementById('site-header');
@@ -302,7 +452,7 @@
     layerToggle.addEventListener('click', () => {
       const next = layerToggle.getAttribute('aria-pressed') !== 'true';
       layerToggle.setAttribute('aria-pressed', String(next));
-      layerToggle.textContent = next ? 'Blueprint Overlay: On' : 'Blueprint Overlay: Off';
+      layerToggle.textContent = next ? UI.overlayOn : UI.overlayOff;
       projectTiles.forEach((tile) => tile.classList.toggle('show-blueprint', next));
     });
   }
@@ -332,12 +482,12 @@
       const notes = document.getElementById('f-notes').value.trim();
 
       const summary = [
-        `ECOX ENGINEERING BRIEF`,
-        `Contact: ${name || 'Not specified'}${org ? ' · ' + org : ''}`,
-        `Disciplines: ${selectedScopes.length ? selectedScopes.join(', ') : 'General Engineering Advisory'}`,
-        `Delivery Stage: ${stage}`,
-        `Site / Region: ${location || 'To be confirmed'}`,
-        `Scope Notes: ${notes || 'Initial technical consultation requested.'}`
+        UI.briefTitle,
+        `${UI.contact}: ${name || UI.notSpecified}${org ? ' · ' + org : ''}`,
+        `${UI.disciplines}: ${selectedScopes.length ? selectedScopes.join(UI.listSep) : UI.general}`,
+        `${UI.stage}: ${stage}`,
+        `${UI.site}: ${location || UI.tbc}`,
+        `${UI.notes}: ${notes || UI.notesDefault}`
       ].join('\n');
 
       briefText.textContent = summary;
@@ -350,10 +500,10 @@
       try {
         await navigator.clipboard.writeText(briefText.textContent);
         const orig = copyBriefBtn.textContent;
-        copyBriefBtn.textContent = 'Copied to Clipboard';
+        copyBriefBtn.textContent = UI.copied;
         setTimeout(() => { copyBriefBtn.textContent = orig; }, 1800);
       } catch {
-        copyBriefBtn.textContent = 'Select text above to copy';
+        copyBriefBtn.textContent = UI.copyFail;
       }
     });
   }

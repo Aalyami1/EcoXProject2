@@ -1,0 +1,45 @@
+/* =====================================================================
+   ECOX — Arabic / right-to-left layer (loaded only by index2.html)
+   Mirrors the physical left/right rules in styles.css and swaps in an
+   Arabic typeface that pairs with Space Grotesk.
+   ===================================================================== */
+:root {
+  --font-sans: 'IBM Plex Sans Arabic', 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+}
+body { font-family: var(--font-sans); line-height: 1.75; }
+
+/* Arabic has no capitals and is harmed by tracking */
+h1, h2, h3, h4, .section-title, .eyebrow, .switcher-label, .cap-tag, .telemetry-item span,
+.stage-num, .project-caption span, .identity-badge, .brief-output h4, .footer-col h4, .btn {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+h1, h2, .section-title { line-height: 1.3; }
+
+/* keep codes, hex values and Latin terms left-to-right */
+.tabular, .concept-letter, bdi { direction: ltr; unicode-bidi: isolate; }
+.brief-output pre { direction: rtl; text-align: right; white-space: pre-wrap; font-family: var(--font-sans); }
+
+/* mirror physical left/right rules from styles.css */
+.blueprint-corner.tl { left: auto; right: 14px; border-width: 2px 2px 0 0; }
+.blueprint-corner.tr { right: auto; left: 14px; border-width: 2px 0 0 2px; }
+.blueprint-corner.bl { left: auto; right: 14px; border-width: 0 2px 2px 0; }
+.blueprint-corner.br { right: auto; left: 14px; border-width: 0 0 2px 2px; }
+
+.strip-item { padding-right: 0; border-right: none; padding-left: 16px; border-left: 1px solid var(--border-light); }
+.strip-item:last-child { border-left: none; }
+@media (max-width: 980px) { .strip-item { border-left: none; padding-left: 0; } }
+
+.stage-btn { text-align: right; }
+.stage-btn:hover { transform: translateX(-4px); }
+
+.cap-tag { left: auto; right: 16px; }
+.cap-inspect:hover span, .cap-inspect span { display: inline-block; }
+
+.voice-item { padding-left: 0; border-left: none; padding-right: 20px; border-right: 3px solid var(--green-bright); }
+.brief-output { border-left: none; border-right: 4px solid var(--green-bright); }
+.modal-body ul { padding-left: 0; padding-right: 18px; }
+
+input, textarea, select { text-align: right; }
+
+.info-list strong { text-align: left; }
