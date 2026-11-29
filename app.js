@@ -7,21 +7,21 @@
 
   const HERO_MODES = {
     solar: {
-      img: './assets/solar-array.jpg',
+      img: './solar-array.jpg',
       alt: 'Utility-scale solar photovoltaic array aligned toward warm morning sunlight',
       discipline: 'Solar & Utility Grid',
       focus: 'Photovoltaic Arrays & HV Substations',
       environment: 'Arid & High-Irradiance Corridors'
     },
     wind: {
-      img: './assets/wind-grid.jpg',
+      img: './wind-grid.jpg',
       alt: 'Coastal wind turbines and high-voltage transmission corridor in golden sunlight',
       discipline: 'Wind & Transmission',
       focus: 'Turbine Foundations & Grid Balancing',
       environment: 'Coastal & Open-Terrain Ridges'
     },
     civic: {
-      img: './assets/sustainable-hub.jpg',
+      img: './sustainable-hub.jpg',
       alt: 'Sustainable steel-and-glass engineering campus with solar canopies and greenery',
       discipline: 'Sustainable Facilities',
       focus: 'Net-Zero Structural & MEP Systems',
