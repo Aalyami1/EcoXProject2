@@ -1,0 +1,81 @@
+/* =====================================================================
+   EcoX theme layer (from Desktop/website1, applied 29 Nov 2026)
+   Loads last on every page, after ecox.css. Colours were also swapped
+   in place; this file adds website1's style details: light glass bar
+   once scrolled (navy wordmark), 6/12/18 radius, bright-green buttons,
+   navy-tinted card shadows and the blueprint grid on navy sheets.
+   Remove the <link> to ecox-theme.css to drop the style details.
+   ===================================================================== */
+:root {
+  --t-navy: #002d74; --t-navy-deep: #0d2a7a; --t-ink: #061844;
+  --t-green: #00ad7c; --t-green-bright: #00b86b; --t-green-hover: #00ce78;
+  --t-ice: #eef3fa; --t-pale: #f7f9fd; --t-slate: #788397; --t-slate-dark: #4a566b;
+  --t-border: rgba(0, 45, 116, 0.12);
+  --t-grid-dark: rgba(238, 243, 250, 0.06); --t-grid-light: rgba(0, 45, 116, 0.055);
+  --t-r-sm: 6px; --t-r-md: 12px; --t-r-lg: 18px;
+  --t-shadow-card: 0 18px 44px -18px rgba(6, 24, 68, 0.14);
+  --t-shadow-deep: 0 28px 64px -20px rgba(3, 12, 36, 0.45);
+  --t-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --line: var(--t-border);
+}
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* ---- bar: transparent over the dark cover, light glass once solid ----- */
+.bar__mark img { height: 30px; width: auto; }
+.bar__mark .logo-on-light { display: none; }
+.bar { transition: background-color .3s var(--t-ease), box-shadow .3s var(--t-ease), color .2s; }
+.bar.is-solid {
+  background: rgba(247, 249, 253, 0.88); color: var(--t-ink);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  box-shadow: 0 1px 0 var(--t-border), 0 8px 30px -16px rgba(0, 45, 116, 0.16);
+}
+.bar.is-solid .logo-on-dark { display: none; }
+.bar.is-solid .logo-on-light { display: block; }
+.bar.is-solid .bar__links a:hover { color: var(--t-green); }
+.bar.is-solid .bar__menu { color: var(--t-navy); border-color: var(--t-border); background: #fff; }
+.bar__menu { border-radius: var(--t-r-sm); }
+@media (max-width: 1180px) {
+  .bar__links { background: #fff; color: var(--t-ink); border-bottom: 1px solid var(--t-border); box-shadow: var(--t-shadow-card); }
+  .bar__links a { border-bottom-color: var(--t-border) !important; }
+}
+.foot__logo { height: 28px; width: auto; }
+
+/* ---- buttons ---------------------------------------------------------- */
+.btn { border-radius: var(--t-r-sm); border-width: 1px; transition: transform .2s var(--t-ease), background-color .2s ease, border-color .2s ease, box-shadow .2s ease, color .2s; }
+.btn:active { transform: translateY(1px); }
+.btn--go { background: var(--t-green-bright); color: var(--t-ink); }
+.btn--go:hover, .btn--go:focus-visible { background: var(--t-green-hover); box-shadow: 0 10px 24px -10px rgba(0, 184, 107, 0.65); }
+.btn--line:hover { border-color: var(--t-green-bright); }
+.x-filter, .form input, .form select, .form textarea { border-radius: var(--t-r-sm); }
+.form input, .form select, .form textarea { border-color: rgba(0, 45, 116, 0.2); }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--t-green); outline: none; box-shadow: 0 0 0 3px rgba(0, 173, 124, 0.12); }
+
+/* ---- cards: radius scale + navy-tinted shadow ------------------------- */
+.card { border-radius: var(--t-r-md); overflow: hidden; border-color: var(--t-border);
+  transition: border-color .25s ease, box-shadow .25s ease, transform .25s var(--t-ease); }
+.card:hover { box-shadow: var(--t-shadow-card); border-color: rgba(0, 173, 124, 0.35); transform: translateY(-2px); }
+.dsheet { border-radius: var(--t-r-lg); overflow: hidden; }
+.photo { border-radius: var(--t-r-md); }
+.phero .photo, .cover .photo { border-radius: 0; }
+.breaker__box { box-shadow: inset 0 0 0 10px rgba(6, 24, 68, 0.6), var(--t-shadow-deep); }
+
+/* ---- navy sheets / cover / footer: website1 gradient + blueprint grid -- */
+.sheet.navy, .cover, .foot {
+  background-image:
+    linear-gradient(to right, var(--t-grid-dark) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--t-grid-dark) 1px, transparent 1px),
+    radial-gradient(circle at 82% 20%, rgba(0, 173, 124, 0.14), transparent 46%),
+    linear-gradient(155deg, var(--t-ink) 0%, var(--t-navy) 52%, var(--t-navy-deep) 100%);
+  background-size: 64px 64px, 64px 64px, auto, auto;
+}
+.foot { background-image:
+    linear-gradient(to right, var(--t-grid-dark) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--t-grid-dark) 1px, transparent 1px);
+  background-size: 64px 64px; background-color: var(--t-ink); }
+.sheet.paper {
+  background-image:
+    linear-gradient(to right, var(--t-grid-light) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--t-grid-light) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+:focus-visible { outline-color: var(--t-green-bright); }
